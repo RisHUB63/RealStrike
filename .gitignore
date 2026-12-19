@@ -1,0 +1,46 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+/Recordings/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.pdb
+*.mdb
+sysinfo.txt
+crashlytics-build.properties
+
+# IDEs and OS
+.vs/
+.idea/
+.vscode/
+.utmp/
+.DS_Store
+
+# Node (the optional relay in server/)
+node_modules/
+
+# Never commit signing material or secrets
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.p8
+.env
+.env.*
+
+# Build outputs: publish these as GitHub Releases, not in git
+*.apk
+*.aab
+*.ipa
+/release/apk/
+
+# The MediaPipe Unity plugin is ~390 MB (desktop libraries, big models). Import it as described in README.md.
+/Packages/com.github.homuler.mediapipe/

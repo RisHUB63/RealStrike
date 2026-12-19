@@ -1,0 +1,5 @@
+# Caddy gets and renews a free HTTPS certificate for your domain automatically,
+# and passes the secure WebSocket (wss://) through to the game server.
+{$RS_DOMAIN} {
+	reverse_proxy relay:8080
+}
